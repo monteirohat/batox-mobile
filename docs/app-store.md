@@ -219,3 +219,24 @@ Version 1.0.1 (build 4) was submitted on 2026-11-27, approved, and released auto
    iPhone for anything that touches the network or SSH.
 3. `version` in app.json and package.json, and the CHANGELOG's section for it.
 4. **What's New in This Version** in App Store Connect: the CHANGELOG's section, in short.
+
+## 11. Updates
+
+1. Build (section 2) and upload the build to TestFlight:
+   `npx eas-cli@latest submit --platform ios --profile production --latest`. Apple processes it in
+   5 to 10 minutes; then install it from TestFlight and check it against a console.
+2. In App Store Connect, open the app, and next to **iOS App** in the sidebar choose **+** to add the
+   version, with the number of `version` in app.json.
+3. Fill **What's New in This Version**, and under **Build** choose the build from TestFlight. The
+   screenshots, description, App Privacy and age rating carry over from the previous version;
+   change them only if the app changed what they say. Export compliance isn't asked again, since
+   the build declares it (section 4).
+4. **Add for Review**, then **Submit for Review**. **Version Release** decides what happens after
+   approval: released at once (as 1.0.1 was) or by hand.
+
+Version 1.1.0 (build 5) was uploaded to TestFlight on 2026-11-30. Its What's New, which leaves the
+word BIOS out as the listing does:
+
+> A new screen shows the system files each emulator needs on your console, with a check on those
+> in place, and sends your own files where Batocera looks for them. Needs BatoX 1.11.0 or later on
+> the console.

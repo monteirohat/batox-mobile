@@ -158,3 +158,32 @@ console is on the user's own network.
    then `./gradlew :app:assembleRelease` in `android/`, and install
    `android/app/build/outputs/apk/release/app-release.apk`).
 3. `version` in app.json and package.json, and the CHANGELOG's section for it.
+
+## 7. Updates
+
+Version 1.0.0 is on Google Play at
+<https://play.google.com/store/apps/details?id=br.com.algore.batox>.
+
+There is no Google service account key for `eas submit`, so each version goes up by hand:
+
+1. Build the bundle (section 1) and download the `.aab` from the build's page on expo.dev.
+2. Check that it is signed with the upload key Google Play knows. EAS keeps the key (Build
+   Credentials, the default one); `keytool -printcert -jarfile <file>.aab` shows its SHA-1,
+   `E3:30:47:6C:A8:8C:49:D0:4A:25:B1:4D:DB:95:E6:EA:D0:EF:2C:4B`, which has to match the **upload
+   key certificate** in the Play Console (Test and release > App integrity). Google refuses a
+   bundle signed with another key.
+3. In the Play Console, **Test and release > Production > Create new release** (or Internal testing
+   first, then promote the release), upload the bundle, and write the **release notes** (500
+   characters at most per language): the CHANGELOG's section, in short, with the same care as the
+   listing (no third-party marks).
+4. **Next**, **Save**, then send the changes for review from **Publishing overview**. Updates are
+   reviewed too, usually in a few hours to a few days.
+
+Version 1.1.0 (version code 4) was built on 2026-11-30. Its release notes:
+
+```
+<en-US>
+A new screen shows the system files each emulator needs on your console, with a check on those in place, and sends your own files where Batocera looks for them. Needs BatoX 1.11.0 or later on the console.
+Google Play no longer hides the app from devices that only run sideways, such as some Chromebooks.
+</en-US>
+```
