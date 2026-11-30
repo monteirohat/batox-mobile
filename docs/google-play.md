@@ -181,7 +181,9 @@ There is no Google service account key for `eas submit`, so each version goes up
 4. **Next**, **Save**, then send the changes for review from **Publishing overview**. Updates are
    reviewed too, usually in a few hours to a few days.
 
-Version 1.1.0 (version code 4) was built on 2026-11-30. Its release notes:
+Version 1.1.0 (version code 4) was built, uploaded to Production and sent for review on
+2026-11-30, with managed publishing off (it goes live once approved, to everyone). Its release
+notes:
 
 ```
 <en-US>

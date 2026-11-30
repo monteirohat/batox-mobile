@@ -234,7 +234,8 @@ Version 1.0.1 (build 4) was submitted on 2026-11-27, approved, and released auto
 4. **Add for Review**, then **Submit for Review**. **Version Release** decides what happens after
    approval: released at once (as 1.0.1 was) or by hand.
 
-Version 1.1.0 (build 5) was uploaded to TestFlight on 2026-11-30. Its What's New, which leaves the
+Version 1.1.0 (build 5) was uploaded to TestFlight and submitted for review on 2026-11-30. Its
+What's New, which leaves the
 word BIOS out as the listing does:
 
 > A new screen shows the system files each emulator needs on your console, with a check on those
