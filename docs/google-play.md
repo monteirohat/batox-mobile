@@ -170,8 +170,10 @@ There is no Google service account key for `eas submit`, so each version goes up
 2. Check that it is signed with the upload key Google Play knows. EAS keeps the key (Build
    Credentials, the default one); `keytool -printcert -jarfile <file>.aab` shows its SHA-1,
    `E3:30:47:6C:A8:8C:49:D0:4A:25:B1:4D:DB:95:E6:EA:D0:EF:2C:4B`, which has to match the **upload
-   key certificate** in the Play Console (Test and release > App integrity). Google refuses a
-   bundle signed with another key.
+   key certificate** in the Play Console (App integrity, then open **Play Store protection** and go
+   to **Play app signing**; the page also lists Google's own app signing key, which differs). The
+   certificate can be downloaded there (`upload_cert.der`) and read with
+   `keytool -printcert -file upload_cert.der`. Google refuses a bundle signed with another key.
 3. In the Play Console, **Test and release > Production > Create new release** (or Internal testing
    first, then promote the release), upload the bundle, and write the **release notes** (500
    characters at most per language): the CHANGELOG's section, in short, with the same care as the
