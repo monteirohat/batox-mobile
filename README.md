@@ -3,12 +3,18 @@
 BatoX for iOS and Android: install [BatoX](https://github.com/monteirohat/BatoX) on your Batocera
 console and manage it from your phone. Built with Expo (React Native).
 
-> **Status:** version 1.0.0, on its way to Google Play, published by Algore Tecnologia. The app
-> installs and updates BatoX on a console, connects to one that already runs it, and has every
-> screen of the web panel: the games (and playing one on the TV), uploading games and music,
-> messages on the TV, the play timer, closing the running game, EmulationStation, video, audio,
-> Batocera's settings, the game library, consoles, extensions, logs and API access. The App Store
-> comes after.
+<p>
+  <a href="https://apps.apple.com/app/id6839734943"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="54" vspace="13"></a>
+  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
+</p>
+
+> **Status:** on the [App Store](https://apps.apple.com/app/id6839734943) (iPhone) and
+> [Google Play](https://play.google.com/store/apps/details?id=br.com.algore.batox), published by
+> Algore Tecnologia. The app installs and updates BatoX on a console, connects to one that already
+> runs it, and has every screen of the web panel: the games (and playing one on the TV), uploading
+> games, music and BIOS files, messages on the TV, the play timer, closing the running game,
+> EmulationStation, video, audio, Batocera's settings, the game library, consoles, extensions, logs
+> and API access.
 
 | Home | Menu | Games | A game |
 |---|---|---|---|
@@ -89,11 +95,10 @@ console and manage it from your phone. Built with Expo (React Native).
 
 ## What comes next
 
-1. **Google Play**: the closed test, then production; the steps and the Play Console's answers
-   are in [docs/google-play.md](docs/google-play.md).
-2. **The App Store**: the steps and App Store Connect's answers are in
+1. **Each release** goes to both stores; the steps, and the answers the Play Console and App Store
+   Connect ask for, are in [docs/google-play.md](docs/google-play.md) and
    [docs/app-store.md](docs/app-store.md).
-3. **New BatoX features** come to the app as they reach the web panel, through BatoX's
+2. **New BatoX features** come to the app as they reach the web panel, through BatoX's
    [API](https://github.com/monteirohat/BatoX/blob/main/docs/api.md).
 
 ## Look
