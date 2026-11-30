@@ -208,7 +208,9 @@ is the main risk. Fill **App Review Information** with:
 If Apple still asks to try it, the answer is a demo mode with a simulated console; it doesn't exist
 yet.
 
-Version 1.0.1 (build 4) was submitted on 2026-11-27, released automatically once approved.
+Version 1.0.1 (build 4) was submitted on 2026-11-27, approved, and released automatically on
+2026-11-29 (App Store Connect: Ready for Distribution). It is on the App Store at
+<https://apps.apple.com/app/id6839734943>.
 
 ## 10. Before each release
 
